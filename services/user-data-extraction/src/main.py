@@ -4,8 +4,13 @@ from fastapi.responses import Response, JSONResponse
 from pydantic import BaseModel
 import uvicorn
 
+
 import os
 import json
+
+from dotenv import load_dotenv
+
+load_dotenv()
 
 client = genai.Client()
 
